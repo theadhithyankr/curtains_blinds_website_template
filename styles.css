@@ -938,6 +938,20 @@ button {
     --nav-h: 64px;
   }
 
+  /* Logo — shrink so both lines fit inside 64px nav */
+  .nav__logo {
+    gap: 1px;
+  }
+
+  .nav__logo-main {
+    font-size: 18px;
+  }
+
+  .nav__logo-sub {
+    font-size: 6.5px;
+    letter-spacing: 0.28em;
+  }
+
   /* Nav collapses */
   .nav__toggle {
     display: flex;
