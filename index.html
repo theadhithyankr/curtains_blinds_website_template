@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Elegance Curtains & Blinds — Premium curtains and drapes crafted for rooms that mean something. Based in Kerala.">
+  <title>Elegance Curtains & Blinds — Luxury Drapes</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230f0f0f'/%3E%3Ctext x='16' y='24' font-family='Georgia%2C serif' font-size='22' font-style='italic' fill='%23c9a96e' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="Elegance Curtains &amp; Blinds — Luxury Drapes">
+  <meta property="og:description" content="Premium curtains and drapes crafted for rooms that mean something. Based in Kerala.">
+  <meta property="og:url"         content="https://YOUR-DOMAIN.vercel.app">
+  <meta property="og:image"       content="https://YOUR-DOMAIN.vercel.app/images/hero.jpg">
+  <meta name="twitter:card"       content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ═══════ NAV ═══════ -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav__logo">
+      <span class="nav__logo-main">Elegance</span>
+      <span class="nav__logo-sub">Curtains &amp; Blinds</span>
+    </a>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks" role="list">
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#why-us">Why Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ═══════ HERO ═══════ -->
+  <section class="hero" id="hero" aria-label="Hero">
+    <div class="hero__overlay" aria-hidden="true"></div>
+    <div class="hero__content">
+      <h1 class="hero__headline">Dress Your Space.</h1>
+      <p class="hero__sub">Curtains crafted for rooms that mean something.</p>
+    </div>
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="hero__scroll-line"></div>
+      <svg class="hero__scroll-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+        <polyline points="6 9 12 15 18 9"></polyline>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ═══════ COLLECTIONS ═══════ -->
+  <section class="collections" id="collections" aria-label="Collections">
+    <div class="collections__header reveal">
+      <span class="eyebrow">The Collections</span>
+      <h2 class="section-title">Six fabrics. Infinite rooms.</h2>
+    </div>
+
+    <div class="collections__grid">
+
+      <article class="card reveal" style="--delay: 0ms">
+        <div class="card__images">
+          <img class="card__img card__img--base"
+               src="images/onyx-base.jpg"
+               alt="Onyx velvet fabric texture" loading="lazy" width="800" height="1067">
+          <img class="card__img card__img--hover"
+               src="images/onyx-room.jpg"
+               alt="Onyx curtains styled in a living room" loading="lazy" width="800" height="1067">
+        </div>
+        <div class="card__label">
+          <span class="card__name">Onyx</span>
+          <span class="card__tagline">Deep velvet, timeless black</span>
+        </div>
+      </article>
+
+      <article class="card reveal" style="--delay: 80ms">
+        <div class="card__images">
+          <img class="card__img card__img--base"
+               src="images/ivory-base.jpg"
+               alt="Ivory linen fabric texture" loading="lazy" width="800" height="1067">
+          <img class="card__img card__img--hover"
+               src="images/ivory-room.jpg"
+               alt="Ivory curtains styled in a bedroom" loading="lazy" width="800" height="1067">
+        </div>
+        <div class="card__label">
+          <span class="card__name">Ivory</span>
+          <span class="card__tagline">Sheer linen, morning light</span>
+        </div>
+      </article>
+
+      <article class="card reveal" style="--delay: 160ms">
+        <div class="card__images">
+          <img class="card__img card__img--base"
+               src="images/dusk-base.jpg"
+               alt="Dusk charcoal fabric texture" loading="lazy" width="800" height="1067">
+          <img class="card__img card__img--hover"
+               src="images/dusk-room.jpg"
+               alt="Dusk curtains styled in a living room" loading="lazy" width="800" height="1067">
+        </div>
+        <div class="card__label">
+          <span class="card__name">Dusk</span>
+          <span class="card__tagline">Charcoal weave, dusk tones</span>
+        </div>
+      </article>
+
+      <article class="card reveal" style="--delay: 240ms">
+        <div class="card__images">
+          <img class="card__img card__img--base"
+               src="images/ember-base.jpg"
+               alt="Ember terracotta fabric texture" loading="lazy" width="800" height="1067">
+          <img class="card__img card__img--hover"
+               src="images/ember-room.jpg"
+               alt="Ember curtains styled in a warm room" loading="lazy" width="800" height="1067">
+        </div>
+        <div class="card__label">
+          <span class="card__name">Ember</span>
+          <span class="card__tagline">Terracotta silk, warm energy</span>
+        </div>
+      </article>
+
+      <article class="card reveal" style="--delay: 320ms">
+        <div class="card__images">
+          <img class="card__img card__img--base"
+               src="images/mist-base.jpg"
+               alt="Mist sheer fabric texture" loading="lazy" width="800" height="1067">
+          <img class="card__img card__img--hover"
+               src="images/mist-room.jpg"
+               alt="Mist curtains styled in a bright room" loading="lazy" width="800" height="1067">
+        </div>
+        <div class="card__label">
+          <span class="card__name">Mist</span>
+          <span class="card__tagline">Gauze sheers, soft diffusion</span>
+        </div>
+      </article>
+
+      <article class="card reveal" style="--delay: 400ms">
+        <div class="card__images">
+          <img class="card__img card__img--base"
+               src="images/gilt-base.jpg"
+               alt="Gilt gold brocade fabric texture" loading="lazy" width="800" height="1067">
+          <img class="card__img card__img--hover"
+               src="images/gilt-room.jpg"
+               alt="Gilt curtains styled in a grand room" loading="lazy" width="800" height="1067">
+        </div>
+        <div class="card__label">
+          <span class="card__name">Gilt</span>
+          <span class="card__tagline">Gold brocade, regal weight</span>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═══════ HOW IT WORKS ═══════ -->
+  <section class="how-it-works" id="process" aria-label="How It Works">
+    <div class="how-it-works__header reveal">
+      <span class="eyebrow">The Process</span>
+      <h2 class="section-title">How it works.</h2>
+    </div>
+    <div class="how-it-works__steps">
+
+      <div class="step reveal" style="--delay: 0ms">
+        <div class="step__number">01</div>
+        <h3 class="step__heading">Consultation</h3>
+        <p class="step__copy">We visit your space, understand your vision, and recommend fabrics that suit your interiors and budget.</p>
+      </div>
+
+      <div class="step reveal" style="--delay: 120ms">
+        <div class="step__number">02</div>
+        <h3 class="step__heading">Measurement</h3>
+        <p class="step__copy">Precise measurements taken for every window — floor-to-ceiling, bay, or arch. No standard sizes, ever.</p>
+      </div>
+
+      <div class="step reveal" style="--delay: 240ms">
+        <div class="step__number">03</div>
+        <h3 class="step__heading">Crafting</h3>
+        <p class="step__copy">Your curtains are made to order using premium fabrics, with every finishing detail chosen by hand.</p>
+      </div>
+
+      <div class="step reveal" style="--delay: 360ms">
+        <div class="step__number">04</div>
+        <h3 class="step__heading">Installation</h3>
+        <p class="step__copy">Our expert team installs everything to perfection — and leaves your space exactly as you imagined.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════ VIDEO SHOWCASE ═══════ -->
+  <section class="video-showcase" aria-label="Our work in a client home">
+    <div class="video-showcase__header reveal">
+      <span class="eyebrow">See Our Work</span>
+      <p class="video-showcase__caption">Filmed inside a client's home in Kerala.</p>
+    </div>
+    <video class="video-showcase__video" controls loop playsinline>
+      <source src="E1-web.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <!-- ═══════ WHY US ═══════ -->
+  <section class="why-us" id="why-us" aria-label="Why Elegance">
+    <div class="why-us__grid">
+
+      <div class="why-us__col reveal" style="--delay: 0ms">
+        <div class="why-us__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M24 6C24 6 10 16 10 28a14 14 0 0 0 28 0C38 16 24 6 24 6z"/>
+            <path d="M24 18v12M18 28h12"/>
+          </svg>
+        </div>
+        <h3 class="why-us__heading">Premium Fabrics</h3>
+        <p class="why-us__copy">Sourced from mills in Italy, Belgium, and India. Every bolt chosen for hand, drape, and longevity.</p>
+      </div>
+
+      <div class="why-us__col reveal" style="--delay: 120ms">
+        <div class="why-us__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="6" y="6" width="36" height="36" rx="2"/>
+            <path d="M6 18h36M18 6v36"/>
+            <circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/>
+            <circle cx="36" cy="36" r="1.5" fill="currentColor" stroke="none"/>
+          </svg>
+        </div>
+        <h3 class="why-us__heading">Custom Sizing</h3>
+        <p class="why-us__copy">Floor-to-ceiling, bay windows, arches — measured to the millimetre. No standard sizes, no compromises.</p>
+      </div>
+
+      <div class="why-us__col reveal" style="--delay: 240ms">
+        <div class="why-us__icon" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M10 38V22l14-14 14 14v16"/>
+            <rect x="18" y="28" width="12" height="10"/>
+            <path d="M6 38h36"/>
+          </svg>
+        </div>
+        <h3 class="why-us__heading">Expert Installation</h3>
+        <p class="why-us__copy">Our team fits every curtain so it hangs exactly as intended. First time, every time.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════ FEATURED ROOM ═══════ -->
+  <section class="featured-room" id="featured" aria-label="The Elegance Standard">
+    <div class="featured-room__overlay" aria-hidden="true"></div>
+    <div class="featured-room__content reveal">
+      <span class="eyebrow eyebrow--center">The Elegance Standard</span>
+      <blockquote class="featured-room__quote">
+        "A room without curtains<br>is a thought left unfinished."
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ═══════ TESTIMONIALS ═══════ -->
+  <section class="testimonials" aria-label="Client Testimonials">
+    <div class="testimonials__header reveal">
+      <span class="eyebrow">Client Stories</span>
+      <h2 class="section-title">Rooms they love.</h2>
+    </div>
+    <div class="testimonials__grid">
+
+      <blockquote class="testimonial reveal" style="--delay: 0ms">
+        <div class="testimonial__stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p class="testimonial__quote">"The curtains transformed our living room entirely. The fabric quality is unlike anything we've seen at this price point."</p>
+        <footer class="testimonial__author">
+          <span class="testimonial__name">Priya M.</span>
+          <span class="testimonial__city">Kochi</span>
+        </footer>
+      </blockquote>
+
+      <blockquote class="testimonial reveal" style="--delay: 120ms">
+        <div class="testimonial__stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p class="testimonial__quote">"From measurement to installation, the entire process was seamless. Our windows have never looked this elegant."</p>
+        <footer class="testimonial__author">
+          <span class="testimonial__name">Rahul K.</span>
+          <span class="testimonial__city">Thrissur</span>
+        </footer>
+      </blockquote>
+
+      <blockquote class="testimonial reveal" style="--delay: 240ms">
+        <div class="testimonial__stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p class="testimonial__quote">"We chose the Onyx collection for our master bedroom — the weight and drape of the fabric is extraordinary."</p>
+        <footer class="testimonial__author">
+          <span class="testimonial__name">Anitha S.</span>
+          <span class="testimonial__city">Calicut</span>
+        </footer>
+      </blockquote>
+
+    </div>
+  </section>
+
+  <!-- ═══════ CONTACT ═══════ -->
+  <section class="contact" id="contact" aria-label="Contact Elegance">
+    <div class="contact__inner">
+
+      <div class="contact__left reveal">
+        <span class="eyebrow">Enquire Now</span>
+        <h2 class="section-title">Let's dress<br><em>your</em> space.</h2>
+        <p class="contact__desc">Reach out for a consultation, fabric sample, or a custom quote. We respond within 24 hours.</p>
+        <p class="contact__detail">Available across Kerala</p>
+      </div>
+
+      <div class="contact__right reveal" style="--delay: 140ms">
+        <form class="contact__form" id="contactForm" novalidate>
+          <div class="form__group">
+            <label class="form__label" for="name">Name</label>
+            <input class="form__input" type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="phone">Phone</label>
+            <input class="form__input" type="tel" id="phone" name="phone" autocomplete="tel" required>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="message">Message</label>
+            <textarea class="form__input form__textarea" id="message" name="message" rows="4" required></textarea>
+          </div>
+          <p class="form__error" id="formError" role="alert" aria-live="polite"></p>
+          <button class="form__submit" type="submit">Send via WhatsApp</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════ FOOTER ═══════ -->
+  <footer class="footer">
+    <p class="footer__copy">&copy; 2026 ELEGANCE CURTAINS &amp; BLINDS. All rights reserved.</p>
+    <div class="footer__social">
+      <a href="#" class="footer__link" aria-label="Elegance Curtains & Blinds on Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true">
+          <rect x="2" y="2" width="20" height="20" rx="5"/>
+          <circle cx="12" cy="12" r="5"/>
+          <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+        </svg>
+        Instagram
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
