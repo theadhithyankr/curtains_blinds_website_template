@@ -937,18 +937,13 @@ button {
     --nav-h: 64px;
   }
 
-  /* Logo — shrink so both lines fit inside 64px nav */
-  .nav__logo {
-    gap: 1px;
+  /* Logo — single line on mobile, no stacking */
+  .nav__logo-sub {
+    display: none;
   }
 
   .nav__logo-main {
-    font-size: 18px;
-  }
-
-  .nav__logo-sub {
-    font-size: 6.5px;
-    letter-spacing: 0.28em;
+    font-size: 22px;
   }
 
   /* Nav collapses */
