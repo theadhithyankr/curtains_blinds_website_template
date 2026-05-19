@@ -150,7 +150,6 @@ button {
   flex-direction: column;
   gap: 2px;
   flex-shrink: 0;
-  line-height: 1;
 }
 
 .nav__logo-main {
