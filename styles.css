@@ -938,10 +938,6 @@ button {
   }
 
   /* Logo — single line on mobile, no stacking */
-  .nav__logo-sub {
-    display: none;
-  }
-
   .nav__logo-main {
     font-size: 22px;
   }
