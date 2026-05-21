@@ -93,9 +93,8 @@
 
   // ─────────────────────────────────────────
   // WHATSAPP FORM
-  // Replace 91XXXXXXXXXX with your number
   // ─────────────────────────────────────────
-  const WA_NUMBER = '91XXXXXXXXXX';
+  const WA_NUMBER = '918547409348';
 
   const contactForm = document.getElementById('contactForm');
   const formError   = document.getElementById('formError');
