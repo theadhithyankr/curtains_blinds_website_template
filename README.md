@@ -1,4 +1,4 @@
-# Elegance
+# Elegance Curtains & Blinds
 
 ## Overview
 Elegance is a static luxury landing page for Elegance Curtains & Blinds, a Kerala-based curtains and drapes business. The page focuses on premium room styling, visual presentation, and responsive single-page delivery.
