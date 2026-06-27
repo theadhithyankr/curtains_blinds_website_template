@@ -1,26 +1,72 @@
+<div align="center">
+
 # Elegance Curtains Landing
 
-Static luxury landing page for Elegance Curtains & Blinds, focused on premium drapes and Kerala-based service.
+Landing page for a curtains and interiors business.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+
+[Repository](https://github.com/theadhithyankr/elegance-curtains-landing)
+
+</div>
+
+## Overview
+
+Elegance Curtains Landing is a home decor project in the TheAdhithyanKR/elegance-curtains-landing repository. Static luxury landing page for Elegance Curtains & Blinds, focused on premium drapes and Kerala-based service.
+
+The README was written from the repository contents, including its manifest files, source tree, and available project metadata. The commands below are based on the build files present in the repository.
 
 ## Key Features
-- Static luxury landing page for Elegance Curtains & Blinds, focused on premium drapes and Kerala-based service
+
+- Single-purpose landing experience for a local business
+- Service and product sections tuned for customer scanning
+- Contact-oriented page flow
+- Lightweight frontend suitable for quick deployment
 
 ## Tech Stack
-- HTML/CSS
+
+- JavaScript
 
 ## Project Structure
-- Key files: index.html.
 
-## Setup and Run
-```bash
-git clone https://github.com/theadhithyankr/elegance-curtains-landing.git
-cd elegance-curtains-landing
-# Open the source files in your preferred editor and run with the matching local toolchain.
-```
+`	ext
+.
+|-- E1-web.mp4
+|-- images/dusk-base.jpg
+|-- images/dusk-room.jpg
+|-- images/ember-base.jpg
+|-- images/ember-room.jpg
+|-- images/featured.jpg
+|-- images/gilt-base.jpg
+|-- images/gilt-room.jpg
+|-- images/hero.jpg
+|-- images/ivory-base.jpg
+|-- images/ivory-room.jpg
+|-- images/mist-base.jpg
+|-- images/mist-room.jpg
+|-- images/onyx-base.jpg
+|-- images/onyx-room.jpg
+|-- index.html
+|-- README.md
+|-- script.js
+|-- styles.css
+|-- vercel.json
+`
+
+## Setup
+
+`ash
+Review the source files in this repository and run them with the matching local toolchain.
+`
 
 ## What This Project Demonstrates
-- Turning a focused product idea into a documented, reviewable repository.
-- Presenting project scope, setup, and technical choices clearly for reviewers and recruiters.
 
-## Repository
-- GitHub: https://github.com/theadhithyankr/elegance-curtains-landing
+- Ability to turn a focused product idea into a working codebase
+- Practical use of the repository's chosen framework and tooling
+- Attention to deployable structure, repeatable setup, and portfolio-ready presentation
+- Project-specific implementation around home decor
+
+## Links
+
+- Repository: [https://github.com/theadhithyankr/elegance-curtains-landing](https://github.com/theadhithyankr/elegance-curtains-landing)
+- Live demo: [https://elegance-nine-kappa.vercel.app](https://elegance-nine-kappa.vercel.app)
