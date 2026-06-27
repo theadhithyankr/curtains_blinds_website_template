@@ -29,7 +29,7 @@ The README was written from the repository contents, including its manifest file
 
 ## Project Structure
 
-`	ext
+```text
 .
 |-- E1-web.mp4
 |-- images/dusk-base.jpg
@@ -51,13 +51,13 @@ The README was written from the repository contents, including its manifest file
 |-- script.js
 |-- styles.css
 |-- vercel.json
-`
+```
 
 ## Setup
 
-`ash
+```bash
 Review the source files in this repository and run them with the matching local toolchain.
-`
+```
 
 ## What This Project Demonstrates
 
